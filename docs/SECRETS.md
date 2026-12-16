@@ -1,5 +1,5 @@
 # 凭据与安全须知
-> 占位符语义（`<REDACTED-…>` / `<REPLACE-…>` / `<YOUR-…>`）与豁免统一见跨仓文档 `F:/Project/docs/PLACEHOLDERS.md`（在本仓库外，故意不写成仓内相对链接）。
+> 占位符语义（`<REDACTED-…>` / `<REPLACE-…>` / `<YOUR-…>`）与豁免统一见跨仓文档 `~/.dsh/docs/project-shared/PLACEHOLDERS.md`（在本仓库外，故意不写成仓内相对链接）。
 
 
 > **一句话**：本仓**不存任何凭据** —— 唯一要用到口令的地方（路由器 SSH）走**兄弟仓**的
